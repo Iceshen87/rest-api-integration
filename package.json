@@ -1,0 +1,26 @@
+{
+  "name": "rest-api-integration",
+  "version": "1.0.0",
+  "description": "Node.js script for REST API data sync automation",
+  "main": "api_sync.js",
+  "scripts": {
+    "start": "node api_sync.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "rest-api",
+    "data-sync",
+    "automation",
+    "nodejs",
+    "fetch"
+  ],
+  "author": "EthanHan <iceshen87@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Iceshen87/rest-api-integration.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
